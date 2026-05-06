@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "kelas kendaraan": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
